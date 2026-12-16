@@ -46,7 +46,7 @@ pipeline {
         
         stage('Build Docker Images') {
             parallel {
-                stage('Build Main App Image') {
+                stage('Build Main Application Image') {
                     steps {
                         script {
                             buildDockerImage(
